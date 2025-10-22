@@ -18,12 +18,12 @@ public class HandlingDob {
 		driver.findElement(By.linkText("Create new account")).click();
 		WebElement day = driver.findElement(By.id("day"));
 		Select s1=new Select(day);
-		s1.selectByIndex(4);
+		s1.selectByIndex(3);
 		WebElement month = driver.findElement(By.id("month"));
 		Select s2=new Select(month);
-		s2.selectByValue("11");
+		s2.selectByValue("9");
 		WebElement year = driver.findElement(By.id("year"));
 		Select s3=new Select(year);
-		s3.selectByVisibleText("1987");
+		s3.selectByVisibleText("2001");
 	}
 }	
